@@ -1,0 +1,6 @@
+{
+  "name": "hagent-built",
+  "description": "Turn a flow of app screens into an Android APK prototype to feel on a real phone: transitions, haptics, sounds, press states and Lottie animations.",
+  "author": { "name": "Hagen Bui" },
+  "repository": "https://github.com/hagenbui/hagent-built"
+}

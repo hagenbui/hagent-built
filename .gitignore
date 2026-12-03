@@ -1,0 +1,4 @@
+# hagent-built: prototype builds
+build/
+.hagent-built-publish
+.DS_Store

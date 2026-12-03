@@ -1,0 +1,11 @@
+{
+  "name": "hagent-built",
+  "owner": { "name": "Hagen Bui" },
+  "plugins": [
+    {
+      "name": "hagent-built",
+      "source": "./",
+      "description": "Turn a flow of app screens into an Android APK prototype to feel on a real phone: transitions, haptics, sounds, press states and Lottie animations."
+    }
+  ]
+}
